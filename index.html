@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joseph Botros — AI Engineer &amp; Data Science Services</title>
+    <meta
+      name="description"
+      content="Professional AI Engineering and Data Science services: predictive machine learning models, Power BI dashboards, SQL reporting, and business analytics."
+    />
+    <meta property="og:title" content="Joseph Botros — AI Engineer &amp; Data Science Services" />
+    <meta
+      property="og:description"
+      content="Professional AI Engineering and Data Science services built to turn complex business data into clear, actionable decisions."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script src="./js/data.js" defer></script>
+    <script src="./js/particles.js" defer></script>
+    <script src="./js/wavySlider.js" defer></script>
+    <script src="./js/app.js" defer></script>
+  </head>
+  <body>
+    <!-- =====================================================
+         1. INTRO LOCK GATE SCREEN
+         ===================================================== -->
+    <section
+      id="intro-screen"
+      class="intro-screen"
+      aria-label="AI Engineering Services Introduction"
+    >
+      <canvas class="particles-canvas" data-particles-canvas aria-hidden="true"></canvas>
+      <div class="wh-paper-grain" aria-hidden="true"></div>
+
+      <header class="intro-header">
+        <span class="intro-brand" data-bind="brandMark">Joseph Botros</span>
+        <div class="intro-header-meta">
+          <span data-bind="primaryTitle">AI ENGINEER</span>
+          <span aria-hidden="true">·</span>
+          <span class="font-mono-tabular intro-header-year" data-bind="yearWithCopy">©2026</span>
+        </div>
+      </header>
+
+      <div class="intro-grid">
+        <div class="intro-copy">
+          <p class="intro-tagline" data-bind="tagline">APPLIED AI &amp; DATA SCIENCE SERVICES</p>
+          <h1 class="intro-title" data-bind="brandMark">Joseph Botros</h1>
+          <p class="intro-role" data-bind="introRole">AI Engineer</p>
+          <p class="intro-summary" data-bind="introSummary"></p>
+          <div class="intro-meta-row">
+            <span data-bind="availability"></span>
+            <span aria-hidden="true">·</span>
+            <span data-bind="languages"></span>
+          </div>
+        </div>
+
+        <div class="intro-portrait-wrap">
+          <div class="intro-portrait-frame">
+            <img
+              data-bind-portrait
+              src="./assets/images/joseph_portrait.jpg"
+              alt="AI Engineer studio portrait"
+              referrerpolicy="no-referrer"
+              class="intro-portrait-img"
+            />
+            <div class="intro-portrait-scrim" aria-hidden="true"></div>
+            <div class="intro-portrait-caption">
+              <span data-bind="brandMark">Joseph Botros</span>
+              <span class="font-mono-tabular" data-bind="primaryTitle">AI ENGINEER</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="intro-slider-container">
+        <div class="wavy-status-row">
+          <div class="wavy-status-left">
+            <svg
+              id="wavy-lock-icon"
+              class="wavy-status-icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="18" height="11" x="3" y="11" rx="2" ry="2" />
+              <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+            </svg>
+            <span id="wavy-status-text">
+              Drag the star along the wave to unlock AI &amp; Data services
+            </span>
+          </div>
+          <div id="wavy-percent-label" class="font-mono-tabular wavy-percent">0%</div>
+        </div>
+
+        <div id="wavy-slider-shell" class="wavy-slider-shell">
+          <div class="wavy-svg-wrap">
+            <svg
+              id="wavy-svg"
+              viewBox="0 0 1000 176"
+              class="wavy-svg"
+              role="presentation"
+            >
+              <defs>
+                <linearGradient id="wh-wave-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#111111" stop-opacity="0.92" />
+                  <stop offset="65%" stop-color="#111111" stop-opacity="1" />
+                  <stop offset="100%" stop-color="#eb4d6d" stop-opacity="1" />
+                </linearGradient>
+                <path
+                  id="wh-wave-text-guide"
+                  d="M 40 62 C 86 6, 178 6, 224 62 S 362 118, 408 62 S 546 6, 592 62 S 730 118, 776 62 S 914 6, 960 62"
+                  fill="none"
+                />
+              </defs>
+
+              <text
+                fill="rgba(17, 17, 17, 0.45)"
+                font-size="13"
+                font-weight="600"
+                letter-spacing="0.08em"
+                class="font-mono-tabular"
+                style="text-transform: uppercase"
+              >
+                <textPath href="#wh-wave-text-guide" startOffset="4%">
+                  Data Analysis · Data Science · Machine Learning · Competitive Programming · AI Engineering
+                </textPath>
+              </text>
+
+              <path
+                id="wavy-track-path"
+                d="M 40 94 C 86 38, 178 38, 224 94 S 362 150, 408 94 S 546 38, 592 94 S 730 150, 776 94 S 914 38, 960 94"
+                fill="none"
+                stroke="rgba(17, 17, 17, 0.16)"
+                stroke-width="3"
+                stroke-linecap="round"
+              />
+
+              <path
+                id="wavy-progress-path"
+                d="M 40 94 C 86 38, 178 38, 224 94 S 362 150, 408 94 S 546 38, 592 94 S 730 150, 776 94 S 914 38, 960 94"
+                fill="none"
+                stroke="url(#wh-wave-gradient)"
+                stroke-width="4"
+                stroke-linecap="round"
+              />
+
+              <g id="wavy-nodes-layer"></g>
+
+              <g id="wavy-endpoint" transform="translate(960, 94)">
+                <circle
+                  id="wavy-endpoint-ring"
+                  r="16"
+                  fill="rgba(17, 17, 17, 0.04)"
+                  stroke="rgba(17, 17, 17, 0.35)"
+                  stroke-width="1.5"
+                  stroke-dasharray="3 3"
+                />
+                <circle id="wavy-endpoint-core" r="5" fill="rgba(17, 17, 17, 0.48)" />
+              </g>
+            </svg>
+
+            <button
+              id="wavy-handle-btn"
+              type="button"
+              role="slider"
+              aria-label="Drag the star along the wavy line to unlock AI and Data Science services"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+              style="left: 4%; top: 53.4%"
+              class="wavy-handle-btn"
+            >
+              <svg
+                id="wavy-star-icon"
+                width="24"
+                height="24"
+                viewBox="0 0 32 32"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M16 2 C17.2 10.4, 21.6 14.8, 30 16 C21.6 17.2, 17.2 21.6, 16 30 C14.8 21.6, 10.4 17.2, 2 16 C10.4 14.8, 14.8 10.4, 16 2 Z"
+                  fill="currentColor"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div id="wavy-mobile-descriptors" class="wavy-mobile-descriptors"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         2. MAIN SERVICES SHOWCASE (LOCKED UNTIL STAR UNLOCK)
+         ===================================================== -->
+    <div id="main-showcase" class="services-root is-hidden">
+      <!-- Floating Pill Navbar -->
+      <header class="site-navbar-wrap">
+        <div id="nav-wrapper" class="site-navbar-inner">
+          <div class="wh-pill-nav">
+            <a href="#hero-section" data-scroll-target="#hero-section" class="nav-brand-link" data-bind="brandMark">
+              Joseph Botros
+            </a>
+            <button
+              id="nav-toggle-btn"
+              type="button"
+              class="nav-toggle-btn"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+            >
+              <svg
+                id="nav-icon-dots"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="1" />
+                <circle cx="19" cy="12" r="1" />
+                <circle cx="5" cy="12" r="1" />
+              </svg>
+              <svg
+                id="nav-icon-close"
+                class="is-hidden"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+
+          <nav
+            id="nav-dropdown"
+            class="wh-pill-dropdown is-hidden"
+            aria-label="Primary navigation"
+          >
+            <ul class="nav-dropdown-list">
+              <li>
+                <a href="#hero-section" data-scroll-target="#hero-section" class="nav-dropdown-link">
+                  <span>Home</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#bio-section" data-scroll-target="#bio-section" class="nav-dropdown-link">
+                  <span>About</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#services" data-scroll-target="#services" class="nav-dropdown-link">
+                  <span>Services &amp; Projects</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#experience" data-scroll-target="#experience" class="nav-dropdown-link">
+                  <span>Training</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#certificates" data-scroll-target="#certificates" class="nav-dropdown-link">
+                  <span>Credentials</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+              <li>
+                <a href="#contact" data-scroll-target="#contact" class="nav-dropdown-link">
+                  <span>Request Service</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </li>
+            </ul>
+
+            <div class="nav-replay-divider">
+              <button id="nav-replay-btn" type="button" class="nav-replay-btn">
+                <span>Lock &amp; Replay Intro</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+              </button>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <!-- HERO + HEY! BIO STAGE WITH STICKY 3D PORTRAIT FLIP -->
+        <div id="hero-bio-stage" class="hero-bio-stage">
+          <div class="wh-paper-grain" aria-hidden="true"></div>
+
+          <!-- Desktop Sticky 3D Flipping Avatar -->
+          <div class="sticky-avatar-stage" aria-hidden="true">
+            <div class="sticky-avatar-pin">
+              <div id="sticky-avatar-card" class="sticky-avatar-card">
+                <div class="sticky-avatar-face is-front">
+                  <img
+                    data-bind-portrait
+                    src="./assets/images/joseph_portrait.jpeg"
+                    alt="AI Engineer studio portrait"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <div class="sticky-avatar-face is-back">
+                  <img
+                    data-bind-portrait
+                    src="./assets/images/joseph_portrait.jpeg"
+                    alt="AI Engineer studio portrait"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PAGE 1: HERO -->
+          <section id="hero-section" class="hero-section">
+            <canvas class="particles-canvas" data-particles-canvas aria-hidden="true"></canvas>
+            <div class="hero-top-spacer" aria-hidden="true"></div>
+
+            <div class="hero-center-stage">
+              <div class="hero-title-wrap">
+                <!-- Glossy 3D Star -->
+                <div class="holo-star-pos" aria-hidden="true">
+                  <svg viewBox="0 0 140 140" width="100%" height="100%" style="filter: drop-shadow(0 14px 22px rgba(17,17,17,0.22))" fill="none">
+                    <defs>
+                      <linearGradient id="star-rim" x1="15%" y1="5%" x2="90%" y2="95%">
+                        <stop offset="0%" stop-color="#d8d4ee" />
+                        <stop offset="32%" stop-color="#8f7cf7" />
+                        <stop offset="68%" stop-color="#3c3a46" />
+                        <stop offset="100%" stop-color="#d0cce4" />
+                      </linearGradient>
+                      <linearGradient id="star-face" x1="20%" y1="15%" x2="85%" y2="85%">
+                        <stop offset="0%" stop-color="#26262c" />
+                        <stop offset="45%" stop-color="#121216" />
+                        <stop offset="100%" stop-color="#08080b" />
+                      </linearGradient>
+                    </defs>
+                    <path
+                      d="M72 12 C76 44, 96 64, 128 68 C96 72, 76 92, 72 124 C68 92, 48 72, 16 68 C48 64, 68 44, 72 12 Z"
+                      transform="translate(3.5, 4)"
+                      fill="url(#star-rim)"
+                    />
+                    <path
+                      d="M70 10 C74 42, 94 62, 126 66 C94 70, 74 90, 70 122 C66 90, 46 70, 14 66 C46 62, 66 42, 70 10 Z"
+                      fill="url(#star-face)"
+                      stroke="url(#star-rim)"
+                      stroke-width="1.6"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      d="M70 18 C72 42, 85 57, 108 63"
+                      stroke="rgba(255,255,255,0.28)"
+                      stroke-width="1.2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+
+                <h1 class="hero-main-title" data-bind="primaryTitle">AI ENGINEER</h1>
+
+                <!-- Glossy 3D Bolt -->
+                <div class="holo-bolt-pos" aria-hidden="true">
+                  <svg viewBox="0 0 130 140" width="100%" height="100%" style="filter: drop-shadow(0 14px 22px rgba(17,17,17,0.24))" fill="none">
+                    <defs>
+                      <linearGradient id="bolt-rim" x1="10%" y1="10%" x2="90%" y2="90%">
+                        <stop offset="0%" stop-color="#9482f7" />
+                        <stop offset="45%" stop-color="#e4e0f2" />
+                        <stop offset="80%" stop-color="#52505d" />
+                        <stop offset="100%" stop-color="#c8c4dc" />
+                      </linearGradient>
+                      <linearGradient id="bolt-face" x1="25%" y1="10%" x2="80%" y2="90%">
+                        <stop offset="0%" stop-color="#26262c" />
+                        <stop offset="50%" stop-color="#121216" />
+                        <stop offset="100%" stop-color="#08080a" />
+                      </linearGradient>
+                    </defs>
+                    <path
+                      d="M78 14 L32 62 C27 67, 30 74, 37 74 L60 74 L44 124 C42 129, 48 132, 52 127 L98 76 C103 70, 100 63, 93 63 L70 63 L86 18 C88 13, 82 10, 78 14 Z"
+                      transform="translate(-4, 3.5)"
+                      fill="url(#bolt-rim)"
+                    />
+                    <path
+                      d="M78 14 L32 62 C27 67, 30 74, 37 74 L60 74 L44 124 C42 129, 48 132, 52 127 L98 76 C103 70, 100 63, 93 63 L70 63 L86 18 C88 13, 82 10, 78 14 Z"
+                      fill="url(#bolt-face)"
+                      stroke="url(#bolt-rim)"
+                      stroke-width="1.5"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-bottom-grid">
+              <div class="hero-year-col">
+                <span class="hero-year-text" data-bind="yearWithCopy">©2026</span>
+              </div>
+
+              <div class="hero-portrait-col">
+                <div class="hero-desktop-spacer" aria-hidden="true"></div>
+                <div class="wh-avatar-card">
+                  <img
+                    data-bind-portrait
+                    src="./assets/images/joseph_portrait.jpeg"
+                    alt="AI Engineer studio portrait"
+                    referrerpolicy="no-referrer"
+                    class="wh-avatar-img"
+                  />
+                </div>
+              </div>
+
+              <div class="hero-tagline-col">
+                <p class="hero-tagline" data-bind="tagline">
+                  APPLIED AI &amp; DATA SCIENCE SERVICES
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 2: HEY! BIO -->
+          <section id="bio-section" class="bio-section">
+            <div class="bio-grid">
+              <div class="bio-left-col">
+                <h2 class="bio-heading">Hey!</h2>
+                <p class="bio-lead" data-bind="bioHeadline"></p>
+              </div>
+
+              <div class="bio-center-col">
+                <div class="bio-desktop-spacer" aria-hidden="true"></div>
+                <div class="bio-mobile-portrait">
+                  <img
+                    data-bind-portrait
+                    src="./assets/images/joseph_portrait.jpeg"
+                    alt="AI Engineer studio portrait"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+              </div>
+
+              <div class="bio-right-col">
+                <div class="bio-paragraphs">
+                  <p data-bind="bioParagraphOne"></p>
+                  <p data-bind="bioParagraphTwo"></p>
+                </div>
+
+                <div class="bio-cta-row">
+                  <button
+                    type="button"
+                    data-scroll-target="#services"
+                    class="btn-view-services"
+                  >
+                    <span>View Services</span>
+                    <span class="btn-arrow-box">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                    </span>
+                  </button>
+
+                  <button
+                    type="button"
+                    data-scroll-target="#contact"
+                    class="btn-request-build"
+                  >
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+                    <span>Request a Service</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- STATEMENT & MARQUEE RIBBON -->
+        <section aria-label="Engineering Statement and Capabilities">
+          <div class="container statement-wrap">
+            <div class="statement-inner">
+              <p id="statement-headline" class="statement-headline"></p>
+              <p class="statement-subcopy" data-bind="statementSubcopy"></p>
+            </div>
+          </div>
+
+          <div class="marquee-band">
+            <div class="wh-marquee-viewport">
+              <div id="capabilities-marquee" class="wh-marquee-track"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SERVICES & COMPLETED PROJECTS SHOWCASE -->
+        <section
+          id="services"
+          class="page-section"
+          aria-labelledby="services-showcase-heading"
+        >
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <p class="section-eyebrow">Service Catalog</p>
+                <h2 id="services-showcase-heading" class="section-title">
+                  Services &amp; Deliverables
+                </h2>
+              </div>
+              <p class="section-desc">
+                Verified Data Science &amp; Machine Learning projects , SQL, and Data Analytics services. Click any card to inspect scope or request a build.
+              </p>
+            </div>
+
+            <div
+              id="domain-filter-tabs"
+              class="filter-tablist"
+              role="tablist"
+              aria-label="Filter service domains"
+            ></div>
+
+            <div id="service-lanes-container" class="lanes-stack"></div>
+          </div>
+        </section>
+
+        <!-- TRAINING & TRACK RECORD (GCI UNIVERSITY OF TOKYO + DATHEON) -->
+        <section
+          id="experience"
+          class="page-section"
+          aria-labelledby="training-heading"
+        >
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <p class="section-eyebrow">Global Training &amp; Engineering Depth</p>
+                <h2 id="training-heading" class="section-title">
+                  Training &amp; Track Record
+                </h2>
+              </div>
+              <p class="section-desc">
+                Backed by elite global AI &amp; Data Science training programs from The University of Tokyo (Japan) and Datheon (India) — engineered into dependable business deliverables.
+              </p>
+            </div>
+
+            <div class="stats-grid">
+              <div>
+                <p id="stat-projects" class="stat-value">10</p>
+                <p class="stat-label">Verified Data Science and Machine learning Projects on GitHub</p>
+              </div>
+              <div>
+                <p id="stat-certs" class="stat-value">07</p>
+                <p class="stat-label">Industry AI, ML &amp; Python Certifications</p>
+              </div>
+              <div>
+                <p id="stat-trainings" class="stat-value">01</p>
+                <p class="stat-label">International AI &amp; Data Science Programs</p>
+              </div>
+            </div>
+
+            <div class="coral-rail-wrap">
+              <div id="training-rows-list" class="training-rows-list"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- VERIFIED CERTIFICATIONS -->
+        <section
+          id="certificates"
+          class="page-section"
+          aria-labelledby="certificates-heading"
+        >
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <p class="section-eyebrow">Credentials</p>
+                <h2 id="certificates-heading" class="section-title">
+                  Verified Certifications
+                </h2>
+              </div>
+
+              <div
+                id="cert-filter-tabs"
+                class="filter-tablist filter-tablist-inline"
+                role="tablist"
+                aria-label="Credential categories"
+              ></div>
+            </div>
+
+            <div id="certs-grid" class="certs-grid"></div>
+          </div>
+        </section>
+
+        <!-- SERVICE INQUIRY FORM & DARK FOOTER -->
+        <div id="contact">
+          <section class="contact-section">
+            <div class="container contact-grid">
+              <div class="contact-left">
+                <div>
+                  <p class="section-eyebrow">Commission a Solution</p>
+                  <h2 class="contact-title">Let&apos;s build.</h2>
+                  <p class="contact-copy">
+                    Ready to turn your data or AI idea into a dependable, results-driven product? Select the service you need and send your goals directly to our inbox.
+                  </p>
+                </div>
+
+                <div class="contact-meta">
+                  <p class="contact-meta-primary" data-bind="availability"></p>
+                  <p>
+                    Response within 24 hours · Working languages:
+                    <span data-bind="languages"></span>
+                  </p>
+                </div>
+              </div>
+
+              <div class="contact-right">
+                <form
+                  id="service-inquiry-form"
+                  class="wh-cream-card inquiry-form-card"
+                  novalidate
+                >
+                  <input
+                    id="form-botcheck"
+                    type="checkbox"
+                    name="botcheck"
+                    class="is-hidden"
+                    tabindex="-1"
+                    aria-hidden="true"
+                  />
+
+                  <div>
+                    <label for="service-request-select" class="form-label">
+                      Requested Service
+                    </label>
+                    <select id="service-request-select" class="form-control"></select>
+                  </div>
+
+                  <div class="form-two-col">
+                    <div>
+                      <label for="client-name" class="form-label">Your Name</label>
+                      <input
+                        id="client-name"
+                        type="text"
+                        required
+                        placeholder="Full name or company"
+                        class="form-control"
+                      />
+                    </div>
+
+                    <div>
+                      <label for="client-email" class="form-label">Your Email</label>
+                      <input
+                        id="client-email"
+                        type="email"
+                        required
+                        placeholder="you@company.com"
+                        class="form-control"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label for="client-scope" class="form-label">
+                      Project Scope &amp; Goals
+                    </label>
+                    <textarea
+                      id="client-scope"
+                      required
+                      rows="4"
+                      placeholder="Describe your dataset, business objective, or desired timeline..."
+                      class="form-control"
+                    ></textarea>
+                  </div>
+
+                  <div id="form-feedback" class="is-hidden" role="status"></div>
+
+                  <button id="form-submit-btn" type="submit" class="submit-btn">
+                    <span>Send Service Request</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </section>
+
+          <footer class="site-footer">
+            <div class="container">
+              <div class="footer-top-bar">
+                <span class="footer-brand" data-bind="brandMark">Joseph Botros</span>
+                <p class="footer-note">
+                  ©<span data-bind="yearLabel">2026</span> · Applied AI Engineering &amp; Data Science Services
+                </p>
+              </div>
+
+              <div class="footer-columns">
+                <div>
+                  <p class="footer-col-title">/Quick links</p>
+                  <ul class="footer-col-list">
+                    <li><a href="#hero-section" data-scroll-target="#hero-section">Home</a></li>
+                    <li><a href="#bio-section" data-scroll-target="#bio-section">About</a></li>
+                    <li><a href="#services" data-scroll-target="#services">Services &amp; Deliverables</a></li>
+                    <li><a href="#experience" data-scroll-target="#experience">Training &amp; Track Record</a></li>
+                    <li><a href="#certificates" data-scroll-target="#certificates">Verified Certifications</a></li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="footer-col-title">/Core Offerings</p>
+                  <ul class="footer-col-list">
+                    <li>Data Science &amp; Power BI Dashboards</li>
+                    <li>Supervised &amp; Unsupervised ML</li>
+                    <li>Time Series &amp; Feature Engineering</li>
+                    <li>SQL &amp; Marketing Data Science</li>
+                  </ul>
+                </div>
+
+                <div>
+                  <p class="footer-col-title">/Experience</p>
+                  <button id="footer-replay-btn" type="button" class="footer-replay-btn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+                    <span>Replay Intro Lock</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="footer-wordmark-wrap" aria-hidden="true">
+              <p class="wh-giant-wordmark">JOSEPH</p>
+            </div>
+          </footer>
+        </div>
+      </main>
+    </div>
+
+    <!-- =====================================================
+         3. SERVICE SCOPE DETAIL MODAL
+         ===================================================== -->
+    <div
+      id="service-modal-backdrop"
+      class="modal-backdrop is-hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div id="service-modal-card" class="modal-card">
+        <div class="modal-hero">
+          <img id="modal-artwork" src="" alt="" referrerpolicy="no-referrer" />
+          <div class="modal-hero-scrim" aria-hidden="true"></div>
+          <button
+            id="modal-close-btn"
+            type="button"
+            class="modal-close-btn"
+            aria-label="Close service details"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+          <div class="modal-hero-meta">
+            <span id="modal-index" class="font-mono-tabular reel-index"></span>
+            <span id="modal-category"></span>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <h3 id="modal-title" class="modal-title"></h3>
+
+          <div class="modal-sections">
+            <div>
+              <p class="modal-label is-accent">Business Impact</p>
+              <p id="modal-value" class="modal-text"></p>
+            </div>
+            <div>
+              <p class="modal-label">What You Receive</p>
+              <p id="modal-deliverable" class="modal-text is-muted"></p>
+            </div>
+          </div>
+
+          <div class="modal-stack-block">
+            <p class="modal-label">Core Engineering Stack</p>
+            <div id="modal-stack-line" class="modal-stack-line"></div>
+          </div>
+
+          <div class="modal-actions">
+            <a
+              id="modal-github-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="modal-sample-btn is-hidden"
+            >
+              <span>Reference Sample</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+            </a>
+
+            <button id="modal-request-btn" type="button" class="modal-request-btn">
+              <span>Request This Service</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z" /><path d="M22 2 11 13" /></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
